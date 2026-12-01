@@ -1,0 +1,6 @@
+duckdb==2.0.1
+fastapi==0.165.0
+google-genai==3.6.1
+pandas==3.1.1
+requests==2.34.2
+uvicorn==0.55.0
